@@ -33,7 +33,7 @@ Graphic User Interface
     
 </details>
 
-🔓 PwdGUI ( Bêta)
+🔓 PwdGUI ( Bêta )
 ----------
 - A simple GUI for PwDGeN
 - ( PwDGeN required )
