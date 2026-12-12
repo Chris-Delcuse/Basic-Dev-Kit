@@ -1,0 +1,35 @@
+
+| "setGraph(" | "Coordinates"     | "RECT"             | ")" |
+|          "" |                "" | "POLAR"            |  "" |
+|          "" |                "" | "OFF"              |  "" |
+|          "" | "Graph Order"     | "SEQ"              |  "" |
+|          "" |                "" | "SIMUL"            |  "" |
+|          "" | "Grid"            | "OFF"              |  "" |
+|          "" |                "" | "ON"               |  "" |
+|          "" | "Axes"            | "OFF"              |  "" |
+|          "" |                "" | "ON"               |  "" |
+|          "" |                "" | "AXES"             |  "" |
+|          "" |                "" | "BOX"              |  "" |
+|          "" | "Leading Cursor"  | "OFF"              |  "" |
+|          "" |                "" | "ON"               |  "" |
+|          "" | "Labels"          | "OFF"              |  "" |
+|          "" |                "" | "ON"               |  "" |
+|          "" | "Seq Axes"        | "TIME"             |  "" |
+|          "" |                "" | "WEB"              |  "" |
+|          "" |                "" | "CUSTOM"           |  "" |
+|          "" | "Solution Method" | "RK"               |  "" |
+|          "" |                "" | "EULER"            |  "" |
+|          "" | "Fields"          | "SLPFLD"           |  "" |
+|          "" |                "" | "DIRFLD"           |  "" |
+|          "" |                "" | "FLDOFF"           |  "" |
+|          "" | "DE Axes"         | "TIME"             |  "" |
+|          "" |                "" | "Y1-VS-Y2"         |  "" |
+|          "" |                "" | "T-VS-Y'"          |  "" |
+|          "" |                "" | "Y-VS-Y'"          |  "" |
+|          "" |                "" | "Y1-VS-Y2'"        |  "" |
+|          "" |                "" | "Y1'-VS-Y2'"       |  "" |
+|          "" | "Style"           | "WIRE FRAME"       |  "" |
+|          "" |                "" | "HIDDEN SURFACE"   |  "" |
+|          "" |                "" | "CONTOUR LEVELS"   |  "" |
+|          "" |                "" | "WIRE AND CONTOUR" |  "" |
+|          "" |                "" | "IMPLICIT PLOT"    |  "" |
