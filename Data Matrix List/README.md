@@ -25,6 +25,7 @@ Note: Locations respected with 391 functions, commands placed under character st
 
 To be placed in the `\main` folder.
 
+>[!NOTE]
 To create this file, use the data editor first, then convert into matrix.
 
 ⌨️ cmd :
