@@ -11,8 +11,8 @@ Example with `cstmkill()` code
     expr(csmkll)
           
 
-Now you can store & launch your little scripts as string.
+<div align="justify">Now you can store & launch your little scripts as string.</div>
 
 📝 Note :
 ---------
-For substrings, replace them by variables, list or DataBase.
+<div align="justify">For substrings, replace them by variables, list or DataBase.</div>
