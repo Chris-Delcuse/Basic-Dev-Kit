@@ -2,6 +2,8 @@
 
 Data List Matrix
 
+To generate code, we need to organize commands in matrices to build sentences through string manipulation.
+
 ----
 
 📒 C4tlg (List)
