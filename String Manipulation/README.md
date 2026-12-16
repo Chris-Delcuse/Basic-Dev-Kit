@@ -29,4 +29,5 @@ String Manipulation
 
     pwdgen(1,10)
 
- ✒️ GUI is the best way to secure inputs on this device.
+> [!NOTE]
+> GUI is the best way to secure inputs on this device.
