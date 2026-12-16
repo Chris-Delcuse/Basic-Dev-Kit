@@ -27,8 +27,9 @@ String Processing
 - Check in RAM that the argument is a string.
 - (Originaly written for OS2)
 
-✒️  For persistant vars prefer `getType()`
+> [!NOTE]
+> For persistant vars prefer `getType()`
 
 -----
-
+> [!IMPORTANT]
 ** `PxlFont` is still not available on Github !
