@@ -1,5 +1,7 @@
 ## ✨️ Basic Dev Kit ✨️
 
+<div align="justify">
+
 Febuary 26, 2026
 
 To mark the release of various TI-89 emulators, i gather here the knowledge i have of this OS (v3.10).
@@ -11,6 +13,6 @@ I'm taking advantage of not having computer, to provide code devoid of personal 
 This repository is primarily intended for advanced users, who want fully utilize the coding Basic features. Pure TI-Basic !
 
 Made to inspire.
+</div>
 
-----
-Chris Delcuse
+<div align="right">Chris Delcuse</div>
