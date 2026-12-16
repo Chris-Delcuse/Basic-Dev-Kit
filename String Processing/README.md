@@ -18,6 +18,9 @@ String Processing
      b+1+lpxl→b
     EndFor
 
+> [!IMPORTANT]
+** `PxlFont` is still not available.
+
 🖼 Preview with PxlFont **
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/TI-Basic_OS-v3.10/refs/heads/main/String%20Processing/PxlFont_Prev.png)
@@ -29,7 +32,3 @@ String Processing
 
 > [!NOTE]
 > For persistant vars prefer `getType()`
-
------
-> [!IMPORTANT]
-** `PxlFont` is still not available.
