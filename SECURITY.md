@@ -1,10 +1,10 @@
 # Security Policy
 
-I provide here, sources which will cause no difficulties to the user integrity and his hardware certification.
-
-For obvious safety reasons, you will not find any `.89x`, `.92x`, `.V2x` files or external links.
-
-I further certify, be author of the materials listed above.
+<div align="justify">I provide here, sources which will cause no difficulties to the user integrity and his hardware certification.
+<br></br>
+For obvious safety reasons, you will not find any .89x, .92x, .V2x files or external links.
+<br></br>
+I further certify, be author of the materials listed above.</div>
 
 ## Supported Versions
 
