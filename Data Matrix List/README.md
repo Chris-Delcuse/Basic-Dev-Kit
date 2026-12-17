@@ -22,9 +22,6 @@ Note: Locations respected with 391 functions, commands placed under character st
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/Basic-Dev-Kit/refs/heads/main/Data%20Matrix%20List/m0de_prev.png)
 
-
-To be placed in the `\main` folder.
-
 >[!NOTE]
 To create this file, use the data editor first, then convert into matrix.
 
@@ -37,11 +34,7 @@ To create this file, use the data editor first, then convert into matrix.
 - `setGraph` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
 
-To be placed in the `\main` folder.
-
 🗄 Table (All)
 --------------
 - `setTable` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
-
-To be placed in the `\main` folder.
