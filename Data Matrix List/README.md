@@ -31,3 +31,17 @@ To create this file, use the data editor first, then convert into matrix.
 ⌨️ cmd :
      
      Data▸Mat varname, m0de
+
+🗄 Graph (All)
+--------------
+- `setGraph` Matrix
+- ( Compatible 89, Titanium, 92, 92+ & v200 )
+
+To be placed in the `\main` folder.
+
+🗄 Table (All)
+--------------
+- `setTable` Matrix
+- ( Compatible 89, Titanium, 92, 92+ & v200 )
+
+To be placed in the `\main` folder.
