@@ -15,6 +15,11 @@ Data List Matrix
 
 Note: Locations respected with 391 functions, commands placed under character strings, such as called on your IDE i.e. space included !
 
+🗄 Graph (All)
+--------------
+- `setGraph` Matrix
+- ( Compatible 89, Titanium, 92, 92+ & v200 )
+
 🗄 Mode (All)
 -------------
 - `setMode` Matrix
@@ -28,11 +33,6 @@ To create this file, use the data editor first, then convert into matrix.
 ⌨️ cmd :
      
      Data▸Mat varname, m0de
-
-🗄 Graph (All)
---------------
-- `setGraph` Matrix
-- ( Compatible 89, Titanium, 92, 92+ & v200 )
 
 🗄 Table (All)
 --------------
