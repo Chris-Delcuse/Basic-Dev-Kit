@@ -15,12 +15,12 @@ Data List Matrix
 
 Note: Locations respected with 391 functions, commands placed under character strings, such as called on your IDE i.e. space included !
 
-🗄 Graph (All)
+🗄 Gr4ph (All)
 --------------
 - `setGraph` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
 
-🗄 Mode (All)
+🗄 M0de (All)
 -------------
 - `setMode` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & V200 )
@@ -34,7 +34,7 @@ To create this file, use the data editor first, then convert into matrix.
      
      Data▸Mat varname, m0de
 
-🗄 Table (All)
+🗄 T4ble (All)
 --------------
 - `setTable` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
