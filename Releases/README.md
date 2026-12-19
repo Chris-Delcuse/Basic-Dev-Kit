@@ -1,4 +1,4 @@
-**THEMATIC FOLDER**
+**RELEASES FOLDER**
 
 Built with Dev Kit.
 
