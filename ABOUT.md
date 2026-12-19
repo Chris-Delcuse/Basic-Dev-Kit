@@ -8,4 +8,4 @@ Point of View :
 
 This depot mainly deals with the 89 92 and v200 machines as full-fledged IDEs
 
-and so it treats the [VAR-LINK] menu as a project manager (not as a file manager)
+and so it treats the [VAR-LINK] menu as a project manager.
