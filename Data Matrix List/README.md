@@ -4,7 +4,6 @@ Data List Matrix
 
 <div align="justify">To generate code, we need to organize commands in matrices to build sentences through string manipulation.</div>
 
-----
 
 📒 C4tlg (List)
 --------
