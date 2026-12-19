@@ -13,7 +13,8 @@ Data List Matrix
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/TI-Basic_OS-v3.10/refs/heads/main/Data%20Matrix%20List/C4talog_preview.png)
 
-Note: Locations respected with 391 functions, commands placed under character strings, such as called on your IDE i.e. space included !
+> [!Note]
+> Locations respected with 391 functions, commands placed under character strings, such as called on your IDE i.e. space included !
 
 🗄 Gr4ph (All)
 --------------
