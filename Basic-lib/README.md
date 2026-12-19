@@ -10,11 +10,6 @@ To manage your multiple projects from the `\main`, use `CopyVar` at the beginnin
 
     CopyVar main\LibName, appfolder\LibName
 
-📒 C4talog (List)
-----------
-- Complete list of the `[CATALOG]` functions
-- ( No "quotation mark", no duplicates )
-
 📈 FnCheck
 ----------
 - Find out available locations to `Define` in all mode.
