@@ -15,9 +15,6 @@
 | ""          | ""                        | "ON"               | ""  |
 | ""          | "Discontinuity Detection" | "OFF"              | ""  |
 | ""          | ""                        | "ON"               | ""  |
-| ""          | "Seq Axes"                | "TIME"             | ""  |
-| ""          | ""                        | "WEB"              | ""  |
-| ""          | ""                        | "CUSTOM"           | ""  |
 | ""          | "Solution Method"         | "RK"               | ""  |
 | ""          | ""                        | "EULER"            | ""  |
 | ""          | "Fields"                  | "SLPFLD"           | ""  |
