@@ -21,6 +21,8 @@ Data List Matrix
 - `setGraph` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
 
+![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/Basic-Dev-Kit/refs/heads/main/Data%20Matrix%20List/gr4ph_prev.png)
+
 🗄 M0de (All)
 -------------
 - `setMode` Matrix
@@ -39,3 +41,5 @@ To create this file, use the data editor first, then convert into matrix.
 --------------
 - `setTable` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
+
+![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/Basic-Dev-Kit/refs/heads/main/Data%20Matrix%20List/T4ble_prev.png)
