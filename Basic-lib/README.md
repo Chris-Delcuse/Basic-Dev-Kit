@@ -23,6 +23,11 @@ To manage your multiple projects from the `\main`, use `CopyVar` at the beginnin
 ---------------
 - Find out available locations to `Define` in graph mode `FUNCTION`
 
+🗄 Gr4ph (All)
+--------------
+- `setGraph` Matrix
+- ( Compatible 89, Titanium, 92, 92+ & V200 )
+
 📺 InitScrn
 -----------
 - Prepare your screen to PxlMode & restore
@@ -55,7 +60,7 @@ To manage your multiple projects from the `\main`, use `CopyVar` at the beginnin
 - Initializes essential variables needed for formal calculation.
 - ( Safer than NewProb )
 
-🗄 Mode (All)
+🗄 M0de (All)
 -------------
 - `setMode` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & V200 )
@@ -68,3 +73,8 @@ To manage your multiple projects from the `\main`, use `CopyVar` at the beginnin
 📺 ScnDtect
 -----------
 - Detect the screen configuration.
+
+🗄 T4ble (All)
+-------------
+- `setTable` Matrix
+- ( Compatible 89, Titanium, 92, 92+ & V200 )
