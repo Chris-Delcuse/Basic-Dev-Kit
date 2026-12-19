@@ -5,6 +5,8 @@ A **Global** folder ( Basic-Lib ) containing advanced functions based on the `ca
 
 **Thematic** folders where you will find details of the functions, screenshots, commands, documentation in a way.
 
+And the **Relaeses** folder, containing apps built with the dev kit.
+
 Point of View :
 
 
