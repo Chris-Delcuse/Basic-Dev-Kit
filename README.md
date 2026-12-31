@@ -1,18 +1,17 @@
 ## ✨️ Basic Dev Kit ✨️
 
-<div align="justify">
+* [About](ABOUT.md)
 
-Febuary 26, 2026
+* **Core & Tools**
+  * [Basic-lib](Basic-lib/)
+  * [Tools](Tools/)
+  * [Releases](Releases/)
 
-To mark the release of various TI-89 emulators, i gather here the knowledge i have of this OS (v3.10).
+* **Data & Strings**
+  * [Data Matrix List](Data%20Matrix%20List/)
+  * [String Manipulation](String%20Manipulation/)
+  * [String Processing](String%20Processing/)
 
-Cstmkill() represents a new direction in TI-Basic development offering new opportunities.
-
-I'm taking advantage of not having computer, to provide code devoid of personal files.
-
-This repository is primarily intended for advanced users, who want fully utilize the coding Basic features. Pure TI-Basic !
-
-Made to inspire.
-</div>
-
-<div align="right">Chris Delcuse</div>
+* **Interface & Scripts**
+  * [Graphic User Interfaces](Graphic%20User%20Interfaces/)
+  * [Linear Scripts](Linear%20Scripts/)
