@@ -6,11 +6,9 @@
   * [Dev-Kit](Basic-lib/)
   * [Releases (with Dev-Kit)](Releases/)
 
-* **Data & Strings**
-  * [Data Matrix List](Data%20Matrix%20List/)
+* **Documentation**
+  * [Linear Scripts](Linear%20Scripts/)
   * [String Manipulation](String%20Manipulation/)
   * [String Processing](String%20Processing/)
-
-* **Interface & Scripts**
   * [Graphic User Interfaces](Graphic%20User%20Interfaces/)
-  * [Linear Scripts](Linear%20Scripts/)
+  * [Data Matrix List](Data%20Matrix%20List/)
