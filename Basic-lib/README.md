@@ -38,7 +38,7 @@ To manage your multiple projects from the `\main`, use `CopyVar` at the beginnin
 - Determine if the integer is even or odd
 
 > [!NOTE]
-> **  This source, is reserved for  automation and programming purposes, and don't claim to be a math reference.
+> This source, is reserved for  automation and programming purposes, and don't claim to be a math reference.
 
 ⛓️ IsString
 ------------
