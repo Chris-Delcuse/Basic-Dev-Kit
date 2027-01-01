@@ -4,8 +4,7 @@
 
 * **Core & Tools**
   * [Basic-lib](Basic-lib/)
-  * [Tools](Tools/)
-  * [Releases](Releases/)
+  * [Released With Dev-Kit](Releases/)
 
 * **Data & Strings**
   * [Data Matrix List](Data%20Matrix%20List/)
