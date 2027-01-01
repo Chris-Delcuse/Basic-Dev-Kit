@@ -3,8 +3,8 @@
 * [About](ABOUT.md)
 
 * **Core & Tools**
-  * [Basic-lib](Basic-lib/)
-  * [Released With Dev-Kit](Releases/)
+  * [Basic-Dev-Kit](Basic-lib/)
+  * [Releases (with Dev-Kit)](Releases/)
 
 * **Data & Strings**
   * [Data Matrix List](Data%20Matrix%20List/)
