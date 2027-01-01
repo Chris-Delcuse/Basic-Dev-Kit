@@ -12,15 +12,15 @@ Data List Matrix
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/TI-Basic_OS-v3.10/refs/heads/main/Data%20Matrix%20List/C4talog_preview.png)
 
-> [!Note]
-> Locations respected with 391 functions, commands placed under character strings, such as called on your IDE i.e. space included !
-
 🗄 Gr4ph (All)
 --------------
 - `setGraph` Matrix
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/Basic-Dev-Kit/refs/heads/main/Data%20Matrix%20List/gr4ph_prev.png)
+
+>[!NOTE]
+To create this file, use the data editor first, then convert into matrix.
 
 🗄 M0de (All)
 -------------
@@ -42,3 +42,6 @@ To create this file, use the data editor first, then convert into matrix.
 - ( Compatible 89, Titanium, 92, 92+ & v200 )
 
 ![Screenshot](https://raw.githubusercontent.com/Chris-Delcuse/Basic-Dev-Kit/refs/heads/main/Data%20Matrix%20List/T4ble_prev.png)
+
+>[!NOTE]
+To create this file, use the data editor first, then convert into matrix.
