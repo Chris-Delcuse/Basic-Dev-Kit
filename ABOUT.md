@@ -17,9 +17,18 @@ Made to inspire.
 
 ----
 
-_**Point of View**_
+<div align="center">
+  
+**Point of View**
+
+
+
 <div align="justify">
   
 _This repo mainly deals with the TI-89, 92 and v200 machines as full-fledged IDEs._
 
 _So, it treats the `[VAR-LINK]` menu as a project manager and the `\main` folder as local repo._
+
+
+</div>
+</div>
