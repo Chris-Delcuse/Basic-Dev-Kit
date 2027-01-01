@@ -3,7 +3,7 @@
 * [About](ABOUT.md)
 
 * **Core & Tools**
-  * [Basic-Dev-Kit](Basic-lib/)
+  * [Dev-Kit](Basic-lib/)
   * [Releases (with Dev-Kit)](Releases/)
 
 * **Data & Strings**
