@@ -21,4 +21,4 @@ Made to inspire.
 
 This repo mainly deals with the 89 92 and v200 machines as full-fledged IDEs
 
-So, it treats the [VAR-LINK] menu as a project manager and the \main folder as local repo.
+So, it treats the `[VAR-LINK]` menu as a project manager and the `\main` folder as local repo.
