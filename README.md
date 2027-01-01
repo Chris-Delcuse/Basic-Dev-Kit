@@ -2,7 +2,7 @@
 
 * [About](ABOUT.md)
 
-* **Core & Tools**
+* **Core & Releases**
   * [Dev-Kit](Basic-lib/)
   * [Releases (with Dev-Kit)](Releases/)
 
