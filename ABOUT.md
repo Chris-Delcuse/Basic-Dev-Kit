@@ -17,7 +17,7 @@ Made to inspire.
 
 ----
 
-**Point of View:**
+**⚠️ Point of View ⚠️**
 <div align="justify">
   
 This repo mainly deals with the 89 92 and v200 machines as full-fledged IDEs.
